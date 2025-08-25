@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: 'Orbitron', Arial, sans-serif;
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+    color: #f1f1f1;
+    text-align: center;
+  }
+  
+  h1 {
+    margin-top: 10px;
+    text-shadow: 0 0 10px cyan;
+  }
+  
+  #hud {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    font-size: 18px;
+    text-shadow: 0 0 5px black;
+  }
+  
+  #gameArea {
+    position: relative;
+    margin: 20px auto;
+    width: 950px;
+    height: 650px;
+    background: repeating-linear-gradient(45deg, #222, #222 20px, #252525 20px, #252525 40px);
+    border: 4px solid #0ff;
+    box-shadow: 0 0 25px cyan;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+  
+  .tank {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-size: cover;
+    transform-origin: center center;
+    transition: transform 0.1s linear;
+  }
+  
+  #tank1 {
+    background-image: url("imagem2.jpg"); /* tanque azul */
+  }
+  #tank2 {
+    background-image: url("tanque.webp"); /* tanque vermelho */
+  }
+  
+  .arrow {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 8px;
+    height: 14px;
+    background: yellow;
+    transform: translateX(-50%);
+    border-radius: 3px;
+    box-shadow: 0 0 8px gold;
+  }
+  
+  .bullet {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: radial-gradient(circle, orange 30%, red 80%);
+    border-radius: 50%;
+    box-shadow: 0 0 10px orange;
+  }
+  
+  .explosion {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: url("gif.gif") no-repeat center/cover;
+    pointer-events: none;
+  }
+  
+  .powerup {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px white;
+  }
+  .powerup.triple { background: cyan; box-shadow: 0 0 15px cyan; }
+  .powerup.missile { background: red; box-shadow: 0 0 15px red; }
+  .powerup.speed { background: lime; box-shadow: 0 0 15px lime; }
+  .powerup.shield { background: gold; box-shadow: 0 0 15px gold; }
+  
+  #roundMessage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    color: white;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 12px;
+    text-shadow: 0 0 15px cyan;
+  }
+  
